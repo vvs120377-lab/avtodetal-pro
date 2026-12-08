@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>АвтоДеталь Про — автозапчасти для иномарок с точным подбором по VIN</title>
+<meta name="description" content="Оригинальные автозапчасти и проверенные аналоги для иномарок. Подбор по VIN за 10 минут, 50 000 позиций на складе в Москве, доставка от 2 часов, возврат денег, если деталь не подойдёт.">
+<meta name="theme-color" content="#09090B">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FF5500'/%3E%3Cpath d='M18 4 9 18h6l-1 10 9-14h-6l1-10Z' fill='%2309090B'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="АвтоДеталь Про — на главную">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z" fill="currentColor"/></svg>
+      </span>
+      <span class="logo-text">АВТО<span class="logo-accent">ДЕТАЛЬ</span><span class="logo-pro">ПРО</span></span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Основная навигация">
+      <a href="#catalog">Каталог</a>
+      <a href="#benefits">Преимущества</a>
+      <a href="#warehouses">Склады</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="header-actions">
+      <span class="city-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.3 7-11a7 7 0 1 0-14 0c0 5.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        <span class="city-badge__main">Москва</span>
+        <span class="city-badge__sub">/ доставка по РФ</span>
+      </span>
+      <a class="btn btn--primary header-cta" href="#lead" data-cta="header">Подобрать деталь</a>
+      <button class="burger" type="button" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-horizon" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <span class="hero-kicker"><span class="pulse-dot" aria-hidden="true"></span>Оригинал и проверенные аналоги · Москва</span>
+
+      <h1>Автозапчасти для иномарок<br>с точным подбором по <span class="vin-tag">VIN-коду</span></h1>
+
+      <h2>Найдём нужную деталь за 10 минут среди 50 000 позиций, привезём от 2 часов и вернём деньги, если она не подойдёт.</h2>
+
+      <div class="hero-cta">
+        <a class="btn btn--primary btn--lg" href="#lead" data-cta="hero">
+          Подобрать запчасть со скидкой
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+        <p class="hero-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          Пришлём цены и сроки в Max, Telegram или перезвоним через 10 минут
+        </p>
+      </div>
+
+      <div class="hero-features">
+        <div class="hero-feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+          </span>
+          <div>
+            <h3>Подбор за 10 минут</h3>
+            <p>Проверка по дилерским каталогам без ошибок.</p>
+          </div>
+        </div>
+        <div class="hero-feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg>
+          </span>
+          <div>
+            <h3>Цены ниже рынка на 25%</h3>
+            <p>Прямые поставки без перекупов и наценок.</p>
+          </div>
+        </div>
+        <div class="hero-feature">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v9H3z"/><path d="M14 9h4l3 3v3h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+          </span>
+          <div>
+            <h3>Доставка от 2 часов</h3>
+            <p>Собственный склад на 50 000 позиций в наличии.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="benefits">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span aria-hidden="true"></span>Боли и решения</span>
+        <h2>Знакомые проблемы <span class="text-accent">решены по-другому</span></h2>
+        <p>Мы собрали три ситуации, из-за которых автовладельцы теряют время и деньги, и закрыли каждую на уровне процесса.</p>
+      </div>
+
+      <div class="pain-grid">
+        <article class="pain-card reveal">
+          <div class="pain-card__top">
+            <span class="pain-num">01</span>
+            <span class="pain-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+            </span>
+          </div>
+          <h3 class="pain-title">Деталь не подошла</h3>
+          <div class="pain-block">
+            <span class="tag tag--pain">Боль</span>
+            <p>Привезли деталь, которая не подошла на подъёмнике.</p>
+          </div>
+          <div class="pain-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+          </div>
+          <div class="pain-solution">
+            <span class="tag tag--solution">Решение</span>
+            <p>Проверяем по дилерскому VIN-каталогу; если не подойдёт — вернём деньги в день обращения.</p>
+          </div>
+        </article>
+
+        <article class="pain-card reveal">
+          <div class="pain-card__top">
+            <span class="pain-num">02</span>
+            <span class="pain-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.2 7 10 4-1.8 7-5.6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+          </div>
+          <h3 class="pain-title">Подделка вместо оригинала</h3>
+          <div class="pain-block">
+            <span class="tag tag--pain">Боль</span>
+            <p>Под видом оригинала продали дешёвую подделку.</p>
+          </div>
+          <div class="pain-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+          </div>
+          <div class="pain-solution">
+            <span class="tag tag--solution">Решение</span>
+            <p>Закупаем напрямую у официальных дистрибьюторов с заводской гарантией от 12 месяцев.</p>
+          </div>
+        </article>
+
+        <article class="pain-card reveal">
+          <div class="pain-card__top">
+            <span class="pain-num">03</span>
+            <span class="pain-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 1.5"/><path d="M9 2h6"/></svg>
+            </span>
+          </div>
+          <h3 class="pain-title">Заказ тянется неделями</h3>
+          <div class="pain-block">
+            <span class="tag tag--pain">Боль</span>
+            <p>Заказ тянется неделями, а цена растёт в процессе.</p>
+          </div>
+          <div class="pain-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></svg>
+          </div>
+          <div class="pain-solution">
+            <span class="tag tag--solution">Решение</span>
+            <p>50 000 ходовых позиций на локальном складе с доставкой в сервис или к дому за 2–4 часа.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--catalog" id="catalog">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span aria-hidden="true"></span>Каталог</span>
+        <h2>Комплекты и запчасти <span class="text-accent">в наличии</span></h2>
+        <p>Выберите тип узла и класс детали — покажем актуальные артикулы, состав комплекта и цену. Все позиции со склада в Москве.</p>
+      </div>
+
+      <div class="catalog-tabs reveal">
+        <div class="tab-row">
+          <span class="tab-label" id="unitTabsLabel">Тип узла</span>
+          <div class="tab-list" role="group" aria-labelledby="unitTabsLabel" id="unitTabs">
+            <button class="tab is-active" type="button" data-unit="maintenance" aria-pressed="true">ТО и расходники</button>
+            <button class="tab" type="button" data-unit="brakes" aria-pressed="false">Тормозная система</button>
+            <button class="tab" type="button" data-unit="suspension" aria-pressed="false">Подвеска и ходовая</button>
+          </div>
+        </div>
+        <div class="tab-row">
+          <span class="tab-label" id="classTabsLabel">Класс детали</span>
+          <div class="tab-list" role="group" aria-labelledby="classTabsLabel" id="classTabs">
+            <button class="tab is-active" type="button" data-class="oem" aria-pressed="true">Оригинал</button>
+            <button class="tab" type="button" data-class="analog" aria-pressed="false">Европа / Япония (Аналог)</button>
+            <button class="tab" type="button" data-class="budget" aria-pressed="false">Оптимальный бюджет</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid" aria-live="polite"></div>
+      <noscript><p class="catalog-noscript">Для просмотра каталога включите JavaScript в браузере.</p></noscript>
+    </div>
+  </section>
+
+  <section class="section" id="warehouses">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span aria-hidden="true"></span>Логистика</span>
+        <h2>Наличие на складах <span class="text-accent">и сроки подачи</span></h2>
+        <p>Четыре точки в Москве, собственный запас ходовых позиций и доставка в сервис или к дому в день заказа.</p>
+      </div>
+
+      <div class="warehouse-summary reveal">
+        <span><span class="stock-dot" aria-hidden="true"></span>50 000 позиций на складе</span>
+        <span><span class="stock-dot" aria-hidden="true"></span>Отгрузка в день заказа</span>
+        <span><span class="stock-dot" aria-hidden="true"></span>Доставка в сервис или к дому</span>
+      </div>
+
+      <div class="warehouse-list reveal">
+        <div class="warehouse-row">
+          <div class="warehouse-main">
+            <span class="warehouse-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>
+            </span>
+            <div>
+              <div class="warehouse-name">Склад Север</div>
+              <div class="warehouse-addr">Дмитровское шоссе, 71Б · САО</div>
+            </div>
+          </div>
+          <span class="warehouse-status"><span class="stock-dot" aria-hidden="true"></span>В наличии •</span>
+          <span class="warehouse-time">Доставка: 2 часа</span>
+        </div>
+
+        <div class="warehouse-row">
+          <div class="warehouse-main">
+            <span class="warehouse-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>
+            </span>
+            <div>
+              <div class="warehouse-name">Склад Юг</div>
+              <div class="warehouse-addr">Каширское шоссе, 61к2 · ЮАО</div>
+            </div>
+          </div>
+          <span class="warehouse-status"><span class="stock-dot" aria-hidden="true"></span>В наличии •</span>
+          <span class="warehouse-time">Доставка: 3 часа</span>
+        </div>
+
+        <div class="warehouse-row">
+          <div class="warehouse-main">
+            <span class="warehouse-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>
+            </span>
+            <div>
+              <div class="warehouse-name">Центральный хаб</div>
+              <div class="warehouse-addr">ул. Складочная, 1с18 · ЦАО</div>
+            </div>
+          </div>
+          <span class="warehouse-status"><span class="stock-dot" aria-hidden="true"></span>В наличии •</span>
+          <span class="warehouse-time">Доставка: 2 часа</span>
+        </div>
+
+        <div class="warehouse-row">
+          <div class="warehouse-main">
+            <span class="warehouse-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M9 21v-6h6v6"/></svg>
+            </span>
+            <div>
+              <div class="warehouse-name">Экспресс-точка МКАД</div>
+              <div class="warehouse-addr">72-й км МКАД, стр. 4 · ЮВАО</div>
+            </div>
+          </div>
+          <span class="warehouse-status"><span class="stock-dot" aria-hidden="true"></span>В наличии •</span>
+          <span class="warehouse-time">Доставка: 1 час</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--reviews" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span aria-hidden="true"></span>Отзывы клиентов</span>
+        <h2>Нас выбирают <span class="text-accent">за точность и сроки</span></h2>
+        <p>Реальные истории автовладельцев, которые заказывали запчасти для своих иномарок в Москве и регионах.</p>
+      </div>
+
+      <div class="reviews-stats reveal">
+        <div class="review-stat">
+          <span class="review-stat__value">1 240</span>
+          <span class="review-stat__label">Отзывов всего</span>
+        </div>
+        <span class="review-stat__divider" aria-hidden="true"></span>
+        <div class="review-stat">
+          <span class="review-stat__value">4.9 <span>/ 5</span></span>
+          <span class="review-stat__label">Средний рейтинг</span>
+        </div>
+        <div class="stars" aria-label="Средняя оценка 4.9 из 5">★★★★★</div>
+      </div>
+
+      <div class="review-grid">
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-avatar" aria-hidden="true">ДК</span>
+            <div class="review-person">
+              <div class="review-name">Дмитрий К.</div>
+              <div class="review-car">Toyota Camry 70 · 3.5 V6</div>
+            </div>
+            <time class="review-date" datetime="2026-11-12">12.11.2026</time>
+          </div>
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review-text">Заказывал комплект ТО и передние колодки. Менеджер сам уточнил VIN, прислал три варианта по цене и честно сказал, где аналог не хуже оригинала. Забрал всё на складе через два часа, на подъёмнике встало без доработок.</p>
+          <span class="review-quote" aria-hidden="true">”</span>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-avatar" aria-hidden="true">АС</span>
+            <div class="review-person">
+              <div class="review-name">Анна С.</div>
+              <div class="review-car">Kia Sportage IV · 2.0</div>
+            </div>
+            <time class="review-date" datetime="2026-11-08">08.11.2026</time>
+          </div>
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review-text">Позвонила после того, как в другом магазине прислали не тот фильтр. Здесь по VIN нашли нужный артикул за десять минут и предложили аналог дешевле. Деталь привезли в сервис на следующий день, всё подошло идеально.</p>
+          <span class="review-quote" aria-hidden="true">”</span>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-avatar" aria-hidden="true">СМ</span>
+            <div class="review-person">
+              <div class="review-name">Сергей М.</div>
+              <div class="review-car">BMW 3 Series F30 · 320i</div>
+            </div>
+            <time class="review-date" datetime="2026-10-31">31.10.2026</time>
+          </div>
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review-text">Брал передние диски и колодки. Цена ниже, чем у официалов, но это именно оригинал с заводской упаковкой. Отдельное спасибо, что отговорили от лишней замены суппортов — сэкономил почти сорок тысяч рублей.</p>
+          <span class="review-quote" aria-hidden="true">”</span>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-avatar" aria-hidden="true">ИВ</span>
+            <div class="review-person">
+              <div class="review-name">Игорь В.</div>
+              <div class="review-car">Hyundai Tucson · 2.4 AWD</div>
+            </div>
+            <time class="review-date" datetime="2026-10-27">27.10.2026</time>
+          </div>
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review-text">Нужны были стойки стабилизатора срочно, машина уже на подъёмнике. Заявку оставил в Telegram, через пятнадцать минут прислали счёт, через два часа курьер был в сервисе. Поставили, проехал пять тысяч — тишина.</p>
+          <span class="review-quote" aria-hidden="true">”</span>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-avatar" aria-hidden="true">МЛ</span>
+            <div class="review-person">
+              <div class="review-name">Марина Л.</div>
+              <div class="review-car">Mazda CX-5 · 2.0</div>
+            </div>
+            <time class="review-date" datetime="2026-10-19">19.10.2026</time>
+          </div>
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review-text">Заказывала расходники мужу. Понравилось, что не пришлось разбираться в артикулах: отправила фото СТС и VIN, а мне вернули три варианта с ценами. В итоге взяли аналог и сэкономили около тридцати процентов.</p>
+          <span class="review-quote" aria-hidden="true">”</span>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-avatar" aria-hidden="true">АТ</span>
+            <div class="review-person">
+              <div class="review-name">Алексей Т.</div>
+              <div class="review-car">Volkswagen Tiguan · 2.0 TSI</div>
+            </div>
+            <time class="review-date" datetime="2026-10-11">11.10.2026</time>
+          </div>
+          <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+          <p class="review-text">Заказывал комплект ГРМ. Привезли на день позже обещанного, но менеджер заранее предупредил и дал скидку. По качеству вопросов нет: ремень и ролики оригинальные, сервис подтвердил, что всё по каталогу.</p>
+          <span class="review-quote" aria-hidden="true">”</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--lead" id="lead">
+    <div class="container">
+      <div class="lead-layout">
+        <div class="lead-offer reveal">
+          <span class="eyebrow"><span aria-hidden="true"></span>Специальное предложение</span>
+          <h2>Получите бесплатный подбор запчастей по VIN в 3 ценовых вариантах за 10 минут и скидку 10% на первый заказ</h2>
+
+          <ul class="offer-list">
+            <li>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>
+              Подбор по VIN в трёх вариантах: оригинал, аналог, бюджет
+            </li>
+            <li>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>
+              Проверка совместимости по дилерским каталогам, а не по «похожим» артикулам
+            </li>
+            <li>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>
+              Цены и сроки в Max, Telegram или по телефону в течение 10 минут
+            </li>
+            <li>
+              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>
+              Скидка 10% на первый заказ и фиксация цены на 48 часов
+            </li>
+          </ul>
+
+          <div class="offer-notes">
+            <div class="offer-note">
+              <span class="offer-note__badge">48 часов</span>
+              <p>Скидка закрепляется за вашим номером на 48 часов.</p>
+            </div>
+            <div class="offer-note">
+              <span class="offer-note__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 3 8.2 7 10 4-1.8 7-5.6 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <p>Оплата только при получении и осмотре детали — без предоплат и скрытых доплат.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lead-form-card reveal" id="leadFormCard">
+          <div class="form-card__glow" aria-hidden="true"></div>
+          <div class="lead-form-head">
+            <span class="badge-soft">Бесплатно · без обязательств</span>
+            <h3>Оставьте контакты — подберём деталь</h3>
+            <p>Менеджер уточнит VIN, марку и год авто в переписке. Заявка ни к чему не обязывает.</p>
+          </div>
+
+          <form class="form" id="leadForm" novalidate>
+            <div class="field">
+              <label for="leadName">Имя</label>
+              <input id="leadName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="leadContact">Телефон / ник в Telegram или Max</label>
+              <input id="leadContact" name="contact" type="text" placeholder="+7 999 000-00-00 или @nickname" autocomplete="tel" required>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">Подобрать запчасть со скидкой</button>
+            <p class="form-note">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              Пришлём цены и сроки в Max, Telegram или перезвоним через 10 минут
+            </p>
+          </form>
+
+          <div class="quick-contacts">
+            <a class="quick-link" href="https://t.me/autodetal_pro" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4 20-7Z"/><path d="M22 2 11 13"/></svg>
+              <span><b>Telegram</b><small>@autodetal_pro</small></span>
+            </a>
+            <a class="quick-link" href="https://max.ru/autodetal_pro" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.5 9 9 0 0 1-3.8-.8L3 21l1.8-5.3A8.4 8.4 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3 8.4 8.4 0 0 1 21 11.5Z"/><path d="M8.5 10.5v4"/><path d="M12 9v5.5"/><path d="M15.5 10.5v4"/></svg>
+              <span><b>Max</b><small>@autodetal_pro</small></span>
+            </a>
+            <a class="quick-link" href="tel:+74951204567">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2 4.2 2 2 0 0 1 4 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+              <span><b>Телефон</b><small>+7 (495) 120-45-67</small></span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-block" id="faq">
+        <div class="faq-intro reveal">
+          <span class="eyebrow"><span aria-hidden="true"></span>FAQ</span>
+          <h2>Частые вопросы</h2>
+          <p>Не нашли ответ? Напишите в Telegram или Max — отвечаем в рабочее время в течение 10 минут.</p>
+          <a class="text-link" href="https://t.me/autodetal_pro" target="_blank" rel="noopener">Задать вопрос в Telegram
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item is-open">
+            <button class="faq-question" type="button" aria-expanded="true" aria-controls="faqAnswer1" id="faqQuestion1">
+              <span>Нужен ли VIN, чтобы оставить заявку?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faqAnswer1" role="region" aria-labelledby="faqQuestion1">
+              <div class="faq-answer__inner">
+                <p>Нет. На первом шаге достаточно имени и удобного контакта — VIN, марку, модель и год мы уточним в переписке или по телефону. Если VIN нет под рукой, подберём деталь по фото СТС или номеру кузова.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faqAnswer2" id="faqQuestion2">
+              <span>Что будет, если деталь не подойдёт?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faqAnswer2" role="region" aria-labelledby="faqQuestion2">
+              <div class="faq-answer__inner">
+                <p>Проверяем каждую позицию по дилерскому VIN-каталогу. Если по нашей ошибке деталь не подойдёт, вернём полную стоимость в день обращения и поможем подобрать правильный артикул. Оплата — только при получении и осмотре.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faqAnswer3" id="faqQuestion3">
+              <span>Чем отличаются три ценовых варианта?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faqAnswer3" role="region" aria-labelledby="faqQuestion3">
+              <div class="faq-answer__inner">
+                <p>Оригинал — заводская деталь в упаковке производителя. Аналог из Европы или Японии — проверенные бренды уровня OEM, часто с того же завода. Бюджет — оптимальные аналоги с гарантией и понятным ресурсом. В каждом варианте укажем артикул и производителя.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faqAnswer4" id="faqQuestion4">
+              <span>Как быстро привезёте и можно ли забрать самому?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-answer" id="faqAnswer4" role="region" aria-labelledby="faqQuestion4">
+              <div class="faq-answer__inner">
+                <p>Со склада в Москве — от 2 часов доставкой в сервис или к дому. Самовывоз доступен с четырёх складов в день заказа. По регионам РФ отправляем транспортными компаниями, срок — от 1 до 4 дней.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="logo" href="#top" aria-label="АвтоДеталь Про — на главную">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z" fill="currentColor"/></svg>
+        </span>
+        <span class="logo-text">АВТО<span class="logo-accent">ДЕТАЛЬ</span><span class="logo-pro">ПРО</span></span>
+      </a>
+      <p>Оригинальные запчасти и проверенные аналоги для иномарок с точным подбором по VIN.</p>
+    </div>
+    <div class="footer-contacts">
+      <a href="tel:+74951204567">+7 (495) 120-45-67</a>
+      <a href="https://t.me/autodetal_pro" target="_blank" rel="noopener">Telegram · @autodetal_pro</a>
+      <span>Москва, 4 склада · доставка по РФ</span>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 АвтоДеталь Про</span>
+      <span>Информация на сайте не является публичной офертой.</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="orderModal" aria-hidden="true">
+  <div class="modal__overlay" data-close="modal"></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" type="button" data-close="modal" aria-label="Закрыть окно">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12"/><path d="M18 6 6 18"/></svg>
+    </button>
+    <span class="eyebrow"><span aria-hidden="true"></span>Быстрый заказ</span>
+    <h3 id="modalTitle">Оформить заявку</h3>
+    <p class="modal__kit" id="modalKit">Комплект: —</p>
+
+    <form class="form" id="modalForm" novalidate>
+      <div class="field">
+        <label for="modalName">Имя</label>
+        <input id="modalName" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+      </div>
+      <div class="field">
+        <label for="modalContact">Телефон / ник в Telegram или Max</label>
+        <input id="modalContact" name="contact" type="text" placeholder="+7 999 000-00-00 или @nickname" autocomplete="tel" required>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit">Отправить заявку</button>
+      <p class="form-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        Пришлём цены и сроки в Max, Telegram или перезвоним через 10 минут
+      </p>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
